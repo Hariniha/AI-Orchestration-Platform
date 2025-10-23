@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --bg-warm: #FAFAF9;
+  --bg-cream: #F5F5F4;
+  --text-primary: #1C1917;
+  --text-secondary: #57534E;
+}
+
+html,body,#root{
+  height:100%;
+}
+
+body{
+  @apply bg-[color:var(--bg-warm)] text-[color:var(--text-primary)] antialiased;
+  font-feature-settings: "liga" 1;
+}
+
+.card{
+  @apply bg-white rounded-lg shadow-warm p-6 border border-[color:#F3F2F2];
+}
